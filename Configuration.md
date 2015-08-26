@@ -1,9 +1,10 @@
-First, rename the file .env.example to .env.
+* Rename the .env.example file to .env.
 
 ```bash
 mv .env.example .env
 ```
-Edit your .env file:
+
+* Edit your .env file:
 
 ```
 APP_ENV=local
@@ -43,4 +44,9 @@ API_CONDITIONAL_REQUEST=false
 API_STRICT=false
 API_DEFAULT_FORMAT=json
 API_DEBUG=false
+```
+* Run migrations
+```bash
+- php artisan migrate:install
+- php artisan migrate
 ```
