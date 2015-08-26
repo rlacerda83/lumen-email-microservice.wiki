@@ -45,10 +45,5 @@ API_STRICT=false
 API_DEFAULT_FORMAT=json
 API_DEBUG=false
 ```
-* Run migrations
-```bash
-- php artisan migrate:install
-- php artisan migrate
-```
 
 [← Installation](https://github.com/rlacerda83/lumen-email-microservice/wiki/Installation) | [Usage →](https://github.com/rlacerda83/lumen-email-microservice/wiki/Rate-Limiting)
