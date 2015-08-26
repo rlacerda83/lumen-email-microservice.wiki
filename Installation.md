@@ -25,4 +25,10 @@ composer require rlacerda83/service-email:1.0.x@dev
 > At this time the package is still in a developmental stage and as such does not have a **stable** release.
 > You may need to set your `minimum-stability` to `dev`.
 
+Run migrations
+```bash
+- php artisan migrate:install
+- php artisan migrate
+```
+
 [Configuration →](https://github.com/rlacerda83/lumen-email-microservice/wiki/Configuration)
