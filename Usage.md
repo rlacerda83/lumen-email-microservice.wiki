@@ -4,7 +4,7 @@ For details on how to make calls, access the page [← Making Requests To API](h
 ### Parameters
 
 Field     | Required | Type   | Description   
-:--------:|:--------:|:------:|:---------------------
+:---------|:---------|:-------|:---------------------
 to        | yes      | string | Receiver
 from      | no       | string | if not informed uses the configuration file
 origin    | no       | string | Defines the origin of the email
@@ -27,4 +27,4 @@ POST         | api/emails/send | Send email based in the parameters tables
 It can sort and filter fields in the method that returns all mail.
 These features are provided by QueryParser API package, see more details in the documentation from this link:[QueryParser Wiki](https://github.com/rlacerda83/lumen-api-query-parser/wiki/Usage)
 
-[← Configuration](https://github.com/rlacerda83/lumen-email-microservice/wiki/Installation)
+[← Configuration](https://github.com/rlacerda83/lumen-email-microservice/wiki/Installation) | [Making Requests To API →](https://github.com/rlacerda83/lumen-email-microservice/wiki/Making Requests To API)
