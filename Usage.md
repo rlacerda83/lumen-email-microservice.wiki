@@ -1,53 +1,30 @@
 The service is only available through the API.
 For details on how to make calls, access the page [← Making Requests To API](https://github.com/rlacerda83/lumen-email-microservice/wiki/Makint Request To API)
 
-## Parameters
+### Parameters
 
 Field     | Required | Type   | Description   
-:--------:|:--------:|:------:|:---------------------: 
+:--------:|:--------:|:------:|:---------------------
 to        | yes      | string | Receiver
 from      | no       | string | if not informed uses the configuration file
 origin    | no       | string | Defines the origin of the email
 send_type | yes      | string | Defines the send method **queue** / **now**
+save      | no       | boolean| Defines if the email is stored in the database
 cc        | no       | array  | Cc emails
 bcc       | no       | array  | Bcc emails
 subject   | yes      | string | Email subject
 html      | yes      | text   | Email body
 
-### Get All Emails:
-To make the ordering, you need only send a parameter called sort, and the value should be the field you want to sort.
+### API Methods
 
-**Sort asc**:
-- Example call - `http://yourapi.com/users?sort=id`
-- Result - `Select * from users order by id asc;`
+Request Type | URL             | Description   
+:------------|:----------------|:--------------------------- 
+GET          | api/emails      | Returns all emails saved in the database *
+GET          | api/emails/id   | Returns the requested email
+DELETE       | api/emails/id   | Deletes the email
+POST         | api/emails/send | Send email based in the parameters tables
 
-**Sort desc**:
-To sort desc need to put the character **-** before the field.
+It can sort and filter fields in the method that returns all mail.
+These features are provided by QueryParser API package, see more details in the documentation from this link:[QueryParser Wiki](https://github.com/rlacerda83/lumen-api-query-parser/wiki/Usage)
 
-- Example call - `http://yourapi.com/users?sort=-id`
-- Result - `Select * from users order by id desc;`
-
-To order multiple fields, you must separate the fields by commas.
-
-**Sort multiple**:
-- Example call - `http://yourapi.com/users?sort=id,name`
-- Result - `Select * from users order by id, name asc;`
-
-### Filter Example:
-To make the filter, you need to send a parameter with the name of the field, and the value should be the value you want to filter.
-
-You can send more than one value per field, separating them with commas.
-
-**Filter simple**:
-- Example call - `http://yourapi.com/users?id=2`
-- Result - `Select * from users where id = 2;`
-
-**Filter multiple value**:
-- Example call - `http://yourapi.com/users?id=1,5`
-- Result - `Select * from users where (id = 1 or id = 5);`
-
-**Combined filters**:
-- Example call - `http://yourapi.com/users?id=1&name=Alex`
-- Result - `Select * from users where id = 1 and name = 'Alex';`
-
-[← Installation](https://github.com/rlacerda83/lumen-api-query-parser/wiki/Installation)
+[← Configuration](https://github.com/rlacerda83/lumen-email-microservice/wiki/Installation)
