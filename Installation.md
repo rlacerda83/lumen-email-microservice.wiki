@@ -25,7 +25,7 @@ composer require rlacerda83/service-email:1.0.x@dev
 > At this time the package is still in a developmental stage and as such does not have a **stable** release.
 > You may need to set your `minimum-stability` to `dev`.
 
-Run migrations
+Run migrations in terminal:
 ```bash
 - php artisan migrate:install
 - php artisan migrate
