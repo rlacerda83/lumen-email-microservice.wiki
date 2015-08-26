@@ -17,5 +17,24 @@ If you have strict mode enabled and you pass an invalid `Accept` header an unhan
 ### API Token Header
 You need to send the **Api-Token** parameter in the header, containing the value **key:APP_KEY**. The APP_KEY value is in the configuration file.
 
+### Example Call
+
+**PHP**
+```php
+$ch = curl_init();
+curl_setopt($ch, CURLOPT_URL,"http://service.local.email/api/emails");
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+
+$headers = array();
+$headers[] = 'Accept:application/vnd.app.v1+json';
+$headers[] = 'Api-Token:key:g8MOZ9dYU4ap5F12m95PIPAA5AJG3Sh5';
+curl_setopt($ch, CURLOPT_HTTPHEADER, $headers);
+
+curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 10);
+curl_setopt($ch, CURLOPT_TIMEOUT, 10); 
+	
+$response = curl_exec ($ch);
+curl_close ($ch);
+```
 
 [← Usage](https://github.com/rlacerda83/lumen-email-microservice/wiki/Usage)
