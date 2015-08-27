@@ -1,3 +1,5 @@
+## Config Files
+
 * Rename the .env.example file to .env.
 
 ```bash
@@ -45,5 +47,39 @@ API_STRICT=false
 API_DEFAULT_FORMAT=json
 API_DEBUG=false
 ```
+
+## Config Queue
+
+It can run the queues in two ways:
+- With crontab
+- With supervisord
+
+If you use Ubuntu, you can run the install.sh file.
+The installer will update the project dependencies and configure the queue in the way you want.
+
+### Manual Instalattion
+
+### Crontab
+Run `crontab -e` in terminal and add this line:
+`* * * * * php /path/project/artisan schedule:run 1>> /dev/null 2>&1`
+
+
+### Supervisord
+Install supervisord `sudo apt-get install -y supervisor`
+Create a conf file in `/etc/supervisor/conf.d` and add the following lines:
+
+```
+[program:service-email-queue-listen]
+command=php /path/project/artisan queue:listen --sleep=3 --tries=3 --daemon
+user=your_user
+process_name=%(program_name)s_%(process_num)d
+directory=/path/project
+stdout_logfile=/path/project/storage/logs/service.email.log
+redirect_stderr=true
+autostart=true
+autorestart=true
+startretries=3
+numprocs=2
+``` 
 
 [← Installation](https://github.com/rlacerda83/lumen-email-microservice/wiki/Installation) | [Usage →](https://github.com/rlacerda83/lumen-email-microservice/wiki/Rate-Limiting)
