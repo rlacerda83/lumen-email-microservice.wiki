@@ -70,7 +70,7 @@ Create a conf file in `/etc/supervisor/conf.d` and add the following lines:
 
 ```
 [program:service-email-queue-listen]
-command=php /path/project/artisan queue:listen --sleep=3 --tries=3 --daemon
+command=php /path/project/artisan queue:listen --sleep=3 --tries=3
 user=your_user
 process_name=%(program_name)s_%(process_num)d
 directory=/path/project
