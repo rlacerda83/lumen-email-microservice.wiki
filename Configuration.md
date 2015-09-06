@@ -82,4 +82,4 @@ startretries=3
 numprocs=2
 ``` 
 
-[← Installation](https://github.com/rlacerda83/lumen-email-microservice/wiki/Installation) | [Usage →](https://github.com/rlacerda83/lumen-email-microservice/wiki/Rate-Limiting)
+[← Installation](https://github.com/rlacerda83/lumen-email-microservice/wiki/Installation) | [Usage →](https://github.com/rlacerda83/lumen-email-microservice/wiki/Usage)
