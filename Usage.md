@@ -1,5 +1,5 @@
 The service is only available through the API.
-For details on how to make calls, access the page [← Making Requests To API](https://github.com/rlacerda83/lumen-email-microservice/wiki/Makint Request To API)
+For details on how to make calls, access the page [Making Requests To API](https://github.com/rlacerda83/lumen-email-microservice/wiki/Makint Request To API)
 
 ### Parameters
 
