@@ -27,7 +27,7 @@ DELETE       | api/emails/id   | Deletes the email
 POST         | api/emails/send | Send email based in the parameters tables
 
 It can sort and filter fields in the method that returns all mail.
-These features are provided by QueryParser API package, see more details in the documentation from this link:[QueryParser Wiki](https://github.com/rlacerda83/lumen-api-query-parser/wiki/Usage)
+These features are provided by QueryParser API package, see more details in the documentation from this link: [QueryParser Wiki](https://github.com/rlacerda83/lumen-api-query-parser/wiki/Usage)
 
 
 [← Configuration](https://github.com/rlacerda83/lumen-email-microservice/wiki/Installation) | [Making Requests To API →](https://github.com/rlacerda83/lumen-email-microservice/wiki/Making Requests To API)
