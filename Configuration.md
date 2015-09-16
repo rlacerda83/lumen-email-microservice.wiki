@@ -23,7 +23,7 @@ DB_DATABASE=your_database
 DB_USERNAME=your_user
 DB_PASSWORD=your_password
 
-CACHE_DRIVER=array
+CACHE_DRIVER=memcached
 SESSION_DRIVER=cookie
 QUEUE_DRIVER=database
 
