@@ -1,5 +1,5 @@
 The service is only available through the API.
-For details on how to make calls, access the page [Making Requests To API](https://github.com/rlacerda83/lumen-email-microservice/wiki/Makint Request To API)
+For details on how to make calls, access the page [Making Requests To API](https://github.com/rlacerda83/lumen-email-microservice/wiki/Making-Requests-To-API)
 
 ### Parameters
 
@@ -30,4 +30,4 @@ It can sort and filter fields in the method that returns all mail.
 These features are provided by QueryParser API package, see more details in the documentation from this link: [QueryParser Wiki](https://github.com/rlacerda83/lumen-api-query-parser/wiki/Usage)
 
 
-[← Configuration](https://github.com/rlacerda83/lumen-email-microservice/wiki/Installation) | [Making Requests To API →](https://github.com/rlacerda83/lumen-email-microservice/wiki/Making Requests To API)
+[← Configuration](https://github.com/rlacerda83/lumen-email-microservice/wiki/Installation) | [Making Requests To API →](https://github.com/rlacerda83/lumen-email-microservice/wiki/Making-Requests-To-API)
